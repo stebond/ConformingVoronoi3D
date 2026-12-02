@@ -1,0 +1,24 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Build products (built by CI and attached to each release)
+build/
+*.dll
+*.lib
+*.exp
+*.so
+*.dylib
+dist/
+
+# Personal tests, benchmark output and results (re-created by the benchmark scripts)
+benchmark_results/
+benchmark_results_sandbox/
+benchmark_cartesian_results/
+_to_delete/
+
+# Paper (manuscript, revision notes and its figures)
+ConformingVoronoi3D_CAGEO/
+
+# Superseded manual
+Docs/ConformingVoronoi3D_Manual.docx
