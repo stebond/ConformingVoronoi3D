@@ -7,6 +7,7 @@ authors:
     given-names: "Stefano"
     orcid: "https://orcid.org/0000-0002-1632-5024"
     affiliation: "Department of Civil, Chemical, Environmental and Materials Engineering (DICAM), University of Bologna"
+doi: "10.5281/zenodo.24745954"
 repository-code: "https://github.com/stebond/ConformingVoronoi3D"
 license: MIT
 keywords:

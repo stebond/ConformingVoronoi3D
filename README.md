@@ -1,5 +1,7 @@
 # Conforming Voronoi 3D
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24745954.svg)](https://doi.org/10.5281/zenodo.24745954)
+
 Open-source ParaView plugin with a C++ engine (based on Voro++) that generates 3D Voronoi grids
 approximately conforming to a set of triangulated geological surfaces (horizons, faults), with
 automatic region labels and controlled cell quality. Companion of
@@ -29,3 +31,6 @@ smoke test and attaches the ready-to-use archives to the release (`.github/workf
 
 ## Licence
 MIT (see `LICENSE`); the bundled Voro++ sources keep their modified BSD licence (`voro/LICENSE`).
+
+## Citation
+If you use this software, please cite it via the Zenodo record (all versions: https://doi.org/10.5281/zenodo.24745954) or use the *Cite this repository* button (`CITATION.cff`).
